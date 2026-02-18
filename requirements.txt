@@ -1,0 +1,8 @@
+# TpT Auto-Generator - Requirements
+playwright>=1.40.0
+pyyaml>=6.0
+reportlab>=4.0
+python-docx>=1.1
+beautifulsoup4>=4.12
+requests>=2.31
+aiohttp>=3.9.0

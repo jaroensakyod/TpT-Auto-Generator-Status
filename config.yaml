@@ -1,0 +1,42 @@
+# TpT Auto-Generator - Configuration
+# MVP Version
+
+# Browser Settings
+browser:
+  headless: false  # Set to true for production
+  timeout: 30000  # 30 seconds
+  wait_between_actions: 1000  # ms
+
+# Automation Settings  
+automation:
+  wait_between_posts: 5  # minutes
+  daily_limit: 10  # max products per day
+  auto_publish: true  # auto publish or save as draft
+
+# TpT Settings
+tpt:
+  url: "https://www.teacherspayteachers.com"
+  seller_dashboard: "https://www.teacherspayteachers.com/SellerDashboard"
+  new_product_url: "https://www.teacherspayteachers.com/Product/New"
+
+# Gemini Settings
+gemini:
+  url: "https://gemini.google.com"
+
+# Generation Settings
+generation:
+  min_questions: 10
+  max_questions: 25
+  default_price: 3.99
+
+# Filters
+filters:
+  min_downloads: 100  # only scrape products with 100+ downloads
+  subjects:
+    - "Math"
+    - "Reading"
+    - "Science"
+  grades:
+    - "3rd Grade"
+    - "4th Grade"
+    - "5th Grade"

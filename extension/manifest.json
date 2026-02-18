@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "TpT Auto-Generator",
+  "version": "1.0.0",
+  "description": "Automated TpT worksheet creation using Gemini Web",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting",
+    "sidePanel"
+  ],
+  "side_panel": {
+    "default_path": "sidepanel.html",
+    "default_width": 450
+  },
+  "host_permissions": [
+    "https://www.teacherspayteachers.com/*",
+    "https://gemini.google.com/*",
+    "http://localhost:*/*"
+  ],
+  "action": {
+    "default_title": "Open TpT Generator"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
